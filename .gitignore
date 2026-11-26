@@ -1,0 +1,17 @@
+.venv*/
+__pycache__/
+*.py[cod]
+.env*
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+*.onnx
+*.rar
+*.zip
+*.log
+out*/
+checks/

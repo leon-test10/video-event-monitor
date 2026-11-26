@@ -1,0 +1,11 @@
+{
+  "roi": [0.15, 0.15, 0.86, 0.93],
+  "absence_s": 30,
+  "phone_s": 5,
+  "sample_hz": 4,
+  "max_gap_s": 1.1,
+  "phone_drop_s": 0.75,
+  "min_hit_ratio": 0.70,
+  "person_score": 0.35,
+  "phone_score": 0.33
+}

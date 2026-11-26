@@ -1,0 +1,225 @@
+{"t": 0.0, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.77, 0.72, 0.82, 0.79], "score": 0.91}], "health": "ok"}
+{"t": 0.25, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.77, 0.72, 0.82, 0.79], "score": 0.91}], "health": "ok"}
+{"t": 0.5, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.77, 0.72, 0.82, 0.79], "score": 0.91}], "health": "ok"}
+{"t": 0.75, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.77, 0.72, 0.82, 0.79], "score": 0.91}], "health": "ok"}
+{"t": 1.0, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.77, 0.72, 0.82, 0.79], "score": 0.91}], "health": "ok"}
+{"t": 1.25, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.77, 0.72, 0.82, 0.79], "score": 0.91}], "health": "ok"}
+{"t": 1.5, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.77, 0.72, 0.82, 0.79], "score": 0.91}], "health": "ok"}
+{"t": 1.75, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.77, 0.72, 0.82, 0.79], "score": 0.91}], "health": "ok"}
+{"t": 2.0, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.77, 0.72, 0.82, 0.79], "score": 0.91}], "health": "ok"}
+{"t": 2.25, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.77, 0.72, 0.82, 0.79], "score": 0.91}], "health": "ok"}
+{"t": 2.5, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.77, 0.72, 0.82, 0.79], "score": 0.91}], "health": "ok"}
+{"t": 2.75, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.77, 0.72, 0.82, 0.79], "score": 0.91}], "health": "ok"}
+{"t": 3.0, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.77, 0.72, 0.82, 0.79], "score": 0.91}], "health": "ok"}
+{"t": 3.25, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.77, 0.72, 0.82, 0.79], "score": 0.91}], "health": "ok"}
+{"t": 3.5, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.77, 0.72, 0.82, 0.79], "score": 0.91}], "health": "ok"}
+{"t": 3.75, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.77, 0.72, 0.82, 0.79], "score": 0.91}], "health": "ok"}
+{"t": 4.0, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.77, 0.72, 0.82, 0.79], "score": 0.91}], "health": "ok"}
+{"t": 4.25, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.77, 0.72, 0.82, 0.79], "score": 0.91}], "health": "ok"}
+{"t": 4.5, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.77, 0.72, 0.82, 0.79], "score": 0.91}], "health": "ok"}
+{"t": 4.75, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.77, 0.72, 0.82, 0.79], "score": 0.91}], "health": "ok"}
+{"t": 5.0, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 5.25, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 5.5, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 5.75, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 6.0, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 6.25, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 6.5, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 6.75, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 7.0, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 7.25, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 7.5, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 7.75, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 8.0, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 8.25, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 8.5, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 8.75, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 9.0, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 9.25, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 9.5, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 9.75, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 10.0, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 10.25, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 10.5, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 10.75, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 11.0, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 11.25, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 11.5, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 11.75, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 12.0, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 12.25, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 12.5, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 12.75, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}, {"kind": "cell phone", "box": [0.45, 0.55, 0.5, 0.64], "score": 0.91}], "health": "ok"}
+{"t": 13.0, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 13.25, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 13.5, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 13.75, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 14.0, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 14.25, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 14.5, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 14.75, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 15.0, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 15.25, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 15.5, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 15.75, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 16.0, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 16.25, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 16.5, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 16.75, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 17.0, "detections": [], "health": "ok"}
+{"t": 17.25, "detections": [], "health": "ok"}
+{"t": 17.5, "detections": [], "health": "ok"}
+{"t": 17.75, "detections": [], "health": "ok"}
+{"t": 18.0, "detections": [], "health": "ok"}
+{"t": 18.25, "detections": [], "health": "ok"}
+{"t": 18.5, "detections": [], "health": "ok"}
+{"t": 18.75, "detections": [], "health": "ok"}
+{"t": 19.0, "detections": [], "health": "ok"}
+{"t": 19.25, "detections": [], "health": "ok"}
+{"t": 19.5, "detections": [], "health": "ok"}
+{"t": 19.75, "detections": [], "health": "ok"}
+{"t": 20.0, "detections": [], "health": "ok"}
+{"t": 20.25, "detections": [], "health": "ok"}
+{"t": 20.5, "detections": [], "health": "ok"}
+{"t": 20.75, "detections": [], "health": "ok"}
+{"t": 21.0, "detections": [], "health": "ok"}
+{"t": 21.25, "detections": [], "health": "ok"}
+{"t": 21.5, "detections": [], "health": "ok"}
+{"t": 21.75, "detections": [], "health": "ok"}
+{"t": 22.0, "detections": [], "health": "unusable_picture"}
+{"t": 22.25, "detections": [], "health": "unusable_picture"}
+{"t": 22.5, "detections": [], "health": "unusable_picture"}
+{"t": 22.75, "detections": [], "health": "unusable_picture"}
+{"t": 23.0, "detections": [], "health": "unusable_picture"}
+{"t": 23.25, "detections": [], "health": "unusable_picture"}
+{"t": 23.5, "detections": [], "health": "unusable_picture"}
+{"t": 23.75, "detections": [], "health": "unusable_picture"}
+{"t": 24.0, "detections": [], "health": "ok"}
+{"t": 24.25, "detections": [], "health": "ok"}
+{"t": 24.5, "detections": [], "health": "ok"}
+{"t": 24.75, "detections": [], "health": "ok"}
+{"t": 25.0, "detections": [], "health": "ok"}
+{"t": 25.25, "detections": [], "health": "ok"}
+{"t": 25.5, "detections": [], "health": "ok"}
+{"t": 25.75, "detections": [], "health": "ok"}
+{"t": 26.0, "detections": [], "health": "ok"}
+{"t": 26.25, "detections": [], "health": "ok"}
+{"t": 26.5, "detections": [], "health": "ok"}
+{"t": 26.75, "detections": [], "health": "ok"}
+{"t": 27.0, "detections": [], "health": "ok"}
+{"t": 27.25, "detections": [], "health": "ok"}
+{"t": 27.5, "detections": [], "health": "ok"}
+{"t": 27.75, "detections": [], "health": "ok"}
+{"t": 28.0, "detections": [], "health": "ok"}
+{"t": 28.25, "detections": [], "health": "ok"}
+{"t": 28.5, "detections": [], "health": "ok"}
+{"t": 28.75, "detections": [], "health": "ok"}
+{"t": 29.0, "detections": [], "health": "ok"}
+{"t": 29.25, "detections": [], "health": "ok"}
+{"t": 29.5, "detections": [], "health": "ok"}
+{"t": 29.75, "detections": [], "health": "ok"}
+{"t": 30.0, "detections": [], "health": "ok"}
+{"t": 30.25, "detections": [], "health": "ok"}
+{"t": 30.5, "detections": [], "health": "ok"}
+{"t": 30.75, "detections": [], "health": "ok"}
+{"t": 31.0, "detections": [], "health": "ok"}
+{"t": 31.25, "detections": [], "health": "ok"}
+{"t": 31.5, "detections": [], "health": "ok"}
+{"t": 31.75, "detections": [], "health": "ok"}
+{"t": 32.0, "detections": [], "health": "ok"}
+{"t": 32.25, "detections": [], "health": "ok"}
+{"t": 32.5, "detections": [], "health": "ok"}
+{"t": 32.75, "detections": [], "health": "ok"}
+{"t": 33.0, "detections": [], "health": "ok"}
+{"t": 33.25, "detections": [], "health": "ok"}
+{"t": 33.5, "detections": [], "health": "ok"}
+{"t": 33.75, "detections": [], "health": "ok"}
+{"t": 34.0, "detections": [], "health": "ok"}
+{"t": 34.25, "detections": [], "health": "ok"}
+{"t": 34.5, "detections": [], "health": "ok"}
+{"t": 34.75, "detections": [], "health": "ok"}
+{"t": 35.0, "detections": [], "health": "ok"}
+{"t": 35.25, "detections": [], "health": "ok"}
+{"t": 35.5, "detections": [], "health": "ok"}
+{"t": 35.75, "detections": [], "health": "ok"}
+{"t": 36.0, "detections": [], "health": "ok"}
+{"t": 36.25, "detections": [], "health": "ok"}
+{"t": 36.5, "detections": [], "health": "ok"}
+{"t": 36.75, "detections": [], "health": "ok"}
+{"t": 37.0, "detections": [], "health": "ok"}
+{"t": 37.25, "detections": [], "health": "ok"}
+{"t": 37.5, "detections": [], "health": "ok"}
+{"t": 37.75, "detections": [], "health": "ok"}
+{"t": 38.0, "detections": [], "health": "ok"}
+{"t": 38.25, "detections": [], "health": "ok"}
+{"t": 38.5, "detections": [], "health": "ok"}
+{"t": 38.75, "detections": [], "health": "ok"}
+{"t": 39.0, "detections": [], "health": "ok"}
+{"t": 39.25, "detections": [], "health": "ok"}
+{"t": 39.5, "detections": [], "health": "ok"}
+{"t": 39.75, "detections": [], "health": "ok"}
+{"t": 40.0, "detections": [], "health": "ok"}
+{"t": 40.25, "detections": [], "health": "ok"}
+{"t": 40.5, "detections": [], "health": "ok"}
+{"t": 40.75, "detections": [], "health": "ok"}
+{"t": 41.0, "detections": [], "health": "ok"}
+{"t": 41.25, "detections": [], "health": "ok"}
+{"t": 41.5, "detections": [], "health": "ok"}
+{"t": 41.75, "detections": [], "health": "ok"}
+{"t": 42.0, "detections": [], "health": "ok"}
+{"t": 42.25, "detections": [], "health": "ok"}
+{"t": 42.5, "detections": [], "health": "ok"}
+{"t": 42.75, "detections": [], "health": "ok"}
+{"t": 43.0, "detections": [], "health": "ok"}
+{"t": 43.25, "detections": [], "health": "ok"}
+{"t": 43.5, "detections": [], "health": "ok"}
+{"t": 43.75, "detections": [], "health": "ok"}
+{"t": 44.0, "detections": [], "health": "ok"}
+{"t": 44.25, "detections": [], "health": "ok"}
+{"t": 44.5, "detections": [], "health": "ok"}
+{"t": 44.75, "detections": [], "health": "ok"}
+{"t": 45.0, "detections": [], "health": "ok"}
+{"t": 45.25, "detections": [], "health": "ok"}
+{"t": 45.5, "detections": [], "health": "ok"}
+{"t": 45.75, "detections": [], "health": "ok"}
+{"t": 46.0, "detections": [], "health": "ok"}
+{"t": 46.25, "detections": [], "health": "ok"}
+{"t": 46.5, "detections": [], "health": "ok"}
+{"t": 46.75, "detections": [], "health": "ok"}
+{"t": 47.0, "detections": [], "health": "ok"}
+{"t": 47.25, "detections": [], "health": "ok"}
+{"t": 47.5, "detections": [], "health": "ok"}
+{"t": 47.75, "detections": [], "health": "ok"}
+{"t": 48.0, "detections": [], "health": "ok"}
+{"t": 48.25, "detections": [], "health": "ok"}
+{"t": 48.5, "detections": [], "health": "ok"}
+{"t": 48.75, "detections": [], "health": "ok"}
+{"t": 49.0, "detections": [], "health": "ok"}
+{"t": 49.25, "detections": [], "health": "ok"}
+{"t": 49.5, "detections": [], "health": "ok"}
+{"t": 49.75, "detections": [], "health": "ok"}
+{"t": 50.0, "detections": [], "health": "ok"}
+{"t": 50.25, "detections": [], "health": "ok"}
+{"t": 50.5, "detections": [], "health": "ok"}
+{"t": 50.75, "detections": [], "health": "ok"}
+{"t": 51.0, "detections": [], "health": "ok"}
+{"t": 51.25, "detections": [], "health": "ok"}
+{"t": 51.5, "detections": [], "health": "ok"}
+{"t": 51.75, "detections": [], "health": "ok"}
+{"t": 52.0, "detections": [], "health": "ok"}
+{"t": 52.25, "detections": [], "health": "ok"}
+{"t": 52.5, "detections": [], "health": "ok"}
+{"t": 52.75, "detections": [], "health": "ok"}
+{"t": 53.0, "detections": [], "health": "ok"}
+{"t": 53.25, "detections": [], "health": "ok"}
+{"t": 53.5, "detections": [], "health": "ok"}
+{"t": 53.75, "detections": [], "health": "ok"}
+{"t": 54.0, "detections": [], "health": "ok"}
+{"t": 54.25, "detections": [], "health": "ok"}
+{"t": 54.5, "detections": [], "health": "ok"}
+{"t": 54.75, "detections": [], "health": "ok"}
+{"t": 55.0, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 55.25, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 55.5, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 55.75, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
+{"t": 56.0, "detections": [{"kind": "person", "box": [0.28, 0.27, 0.68, 0.88], "score": 0.92}], "health": "ok"}
